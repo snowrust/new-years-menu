@@ -102,10 +102,10 @@
     .tabular { font-variant-numeric: tabular-nums; }
 
     /* ==========================================================================
-       FIXED TOP BAR WITH FEATHERED PROGRESSIVE BLUR INTO DYNAMIC ISLAND SAFE AREA
+       TOP BAR ATTACHED TO PAGE (NOT FIXED), EXTENDS UP INTO SAFE AREA, NO BLUR
        ========================================================================== */
     .top-nav {
-      position: fixed;
+      position: absolute;
       top: 0;
       left: 0;
       right: 0;
@@ -114,34 +114,13 @@
       pointer-events: none;
     }
 
-    .top-nav::before {
-      content: "";
-      position: absolute;
-      /* Extends above the viewport top so the bar fully covers the notch / Dynamic Island area */
-      inset: calc(-1 * var(--safe-top) - 60px) 0 -28px 0;
-      z-index: -1;
-      pointer-events: none;
-      background: linear-gradient(
-        to bottom,
-        #140B12 0%,
-        #140B12 calc(var(--safe-top) + 60px),
-        rgba(20, 11, 18, 0.9) calc(var(--safe-top) + 84px),
-        rgba(20, 11, 18, 0) 100%
-      );
-      opacity: 1;
-      transition: opacity 220ms var(--spring-effects);
-    }
 
-    .top-nav.is-scrolled::before {
-      opacity: 1;
-    }
 
     @media (prefers-reduced-transparency: reduce) {
-      .top-nav::before, .cart-dock {
+      .cart-dock {
         -webkit-backdrop-filter: none !important;
         backdrop-filter: none !important;
       }
-      .top-nav::before { background: var(--hig-glass-bg-strong); }
       .cart-dock { background-color: var(--hig-glass-bg-strong) !important; }
     }
 
