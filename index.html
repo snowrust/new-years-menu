@@ -93,8 +93,7 @@
       transform: translateZ(0);
       background:
         radial-gradient(62% 45% at 18% 8%, var(--mesh-rose), transparent 72%),
-        radial-gradient(58% 48% at 88% 18%, var(--mesh-purple), transparent 72%),
-        radial-gradient(65% 50% at 50% 92%, var(--mesh-red), transparent 74%);
+        radial-gradient(58% 48% at 88% 18%, var(--mesh-purple), transparent 72%);
     }
 
     button, input { font-family: inherit; color: inherit; }
@@ -530,7 +529,7 @@
       border: 1px solid var(--md-sys-color-outline-variant);
       background: #140B12;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-      margin-bottom: 14px;
+      margin-bottom: 0;
     }
     .receipt-preview-wrap img { width: 100%; height: auto; display: block; }
     .wa-btn {
@@ -1184,10 +1183,7 @@
         body.innerHTML = `
           <div class="receipt-preview-wrap">
             <img src="${state.receiptDataUrl}" alt="Order Receipt Screenshot">
-          </div>
-          <p style="margin:0;font-size:14px;color:var(--md-sys-color-on-surface-variant);text-align:center;">
-            Receipt screenshot captured! Send it via WhatsApp or share the PNG directly from your iPhone Share Sheet.
-          </p>`;
+          </div>`;
         footer.innerHTML = `
           <a class="wa-btn" id="wa-send-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">
             <span>Send Order to WhatsApp</span>
