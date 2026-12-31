@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="NYE Feast">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" id="theme-color-meta" content="#140B12">
+  <title>NYE Feast ’27 — Swiggy Indian Picks</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF4D8D'/%3E%3Cstop offset='55%25' stop-color='%23C2185B'/%3E%3Cstop offset='100%25' stop-color='%237B3FA0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 14l4.2 11.4L48 29.5l-11.8 4.1L32 45l-4.2-11.4L16 29.5l11.8-4.1z' fill='%23FFF7FA'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF4D8D'/%3E%3Cstop offset='55%25' stop-color='%23C2185B'/%3E%3Cstop offset='100%25' stop-color='%237B3FA0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23g)'/%3E%3Cpath d='M90 38l11.8 32L134 82l-32.2 12L90 126l-11.8-32L46 82l32.2-12z' fill='%23FFF7FA'/%3E%3C/svg%3E">
+  <script>
+    (function(){
+      var d = matchMedia("(prefers-color-scheme:dark)").matches;
+      document.documentElement.dataset.theme = d ? "dark" : "light";
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --md-sys-color-surface: #FFF7FA;
+      --md-sys-color-surface-container-low: #FFF0F5;
+      --md-sys-color-surface-container: #FCE8F0;
+      --md-sys-color-surface-container-high: #F7DCE8;
+      --md-sys-color-surface-container-highest: #F1D0DF;
+      --md-sys-color-primary: #C2185B;
+      --md-sys-color-on-primary: #FFFFFF;
+      --md-sys-color-primary-container: #FFD9E3;
+      --md-sys-color-on-primary-container: #4A001F;
+      --md-sys-color-secondary: #7B3FA0;
+      --md-sys-color-on-secondary: #FFFFFF;
+      --md-sys-color-secondary-container: #F1DBFF;
+      --md-sys-color-on-secondary-container: #2E004E;
+      --md-sys-color-tertiary: #D93829;
+      --md-sys-color-tertiary-container: #FFDAD5;
+      --md-sys-color-on-surface: #23141B;
+      --md-sys-color-on-surface-variant: #593E4A;
+      --md-sys-color-outline: rgba(125, 82, 102, 0.42);
+      --md-sys-color-outline-variant: rgba(125, 82, 102, 0.16);
+      --fssai-veg: #15803D;
+      --fssai-nonveg: #C62828;
+      --hig-glass-bg: rgba(255, 245, 249, 0.72);
+      --hig-glass-bg-strong: rgba(255, 247, 250, 0.92);
+      --hig-glass-rim: rgba(255, 255, 255, 0.65);
+      --hig-glass-shadow: 0 12px 36px rgba(90, 14, 52, 0.14), 0 2px 8px rgba(90, 14, 52, 0.08);
+      --hig-scrim: rgba(28, 10, 20, 0.44);
+      --hig-sheet-bg: #FFF7FA;
+      --mesh-rose: rgba(255, 112, 166, 0.24);
+      --mesh-purple: rgba(168, 85, 247, 0.18);
+      --mesh-red: rgba(244, 63, 94, 0.16);
+      --spring-spatial: cubic-bezier(0.34, 1.42, 0.64, 1);
+      --spring-effects: cubic-bezier(0.2, 0, 0, 1);
+      --spring-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+      --font-ios: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+      --tap-min: 44px;
+      --safe-left: max(16px, env(safe-area-inset-left, 0px));
+      --safe-right: max(16px, env(safe-area-inset-right, 0px));
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --md-sys-color-surface: #140B12;
+      --md-sys-color-surface-container-low: #1D111A;
+      --md-sys-color-surface-container: #261622;
+      --md-sys-color-surface-container-high: #321E2D;
+      --md-sys-color-surface-container-highest: #3F2839;
+      --md-sys-color-primary: #FF85B3;
+      --md-sys-color-on-primary: #4E0022;
+      --md-sys-color-primary-container: #8E1042;
+      --md-sys-color-on-primary-container: #FFD9E3;
+      --md-sys-color-secondary: #DDB4FF;
+      --md-sys-color-on-secondary: #420E66;
+      --md-sys-color-secondary-container: #5C2780;
+      --md-sys-color-on-secondary-container: #F1DBFF;
+      --md-sys-color-tertiary: #FF8A7A;
+      --md-sys-color-tertiary-container: #931D14;
+      --md-sys-color-on-surface: #F8E8F0;
+      --md-sys-color-on-surface-variant: #D8BAC8;
+      --md-sys-color-outline: rgba(240, 196, 218, 0.34);
+      --md-sys-color-outline-variant: rgba(240, 196, 218, 0.13);
+      --fssai-veg: #4ADE80;
+      --fssai-nonveg: #FB7185;
+      --hig-glass-bg: rgba(34, 18, 30, 0.72);
+      --hig-glass-bg-strong: rgba(34, 18, 30, 0.92);
+      --hig-glass-rim: rgba(255, 214, 234, 0.18);
+      --hig-glass-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.35);
+      --hig-scrim: rgba(8, 3, 7, 0.64);
+      --hig-sheet-bg: #1D111A;
+      --mesh-rose: rgba(255, 64, 129, 0.22);
+      --mesh-purple: rgba(156, 39, 176, 0.24);
+      --mesh-red: rgba(229, 57, 53, 0.16);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { background-color: var(--md-sys-color-surface); -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100svh; background-color: var(--md-sys-color-surface);
+      color: var(--md-sys-color-on-surface); font-family: var(--font-ios);
+      font-size: 17px; line-height: 1.4; -webkit-font-smoothing: antialiased; overflow-x: clip;
+    }
+
+    .ambient-canvas {
+      position: fixed; inset: -160px; z-index: 0; pointer-events: none; transform: translateZ(0);
+      background:
+        radial-gradient(62% 45% at 18% 8%, var(--mesh-rose), transparent 72%),
+        radial-gradient(58% 48% at 88% 18%, var(--mesh-purple), transparent 72%),
+        radial-gradient(65% 50% at 50% 92%, var(--mesh-red), transparent 74%);
+    }
+
+    button, input { font-family: inherit; color: inherit; }
+    button { touch-action: manipulation; -webkit-touch-callout: none; user-select: none; border: none; background: none; padding: 0; cursor: pointer; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Collapsing HIG Liquid Glass Header */
+    .top-nav {
+      position: sticky; top: 0; z-index: 40;
+      padding: calc(8px + var(--safe-top)) var(--safe-right) 10px var(--safe-left);
+      border-bottom: 0.5px solid transparent;
+      transition: background-color 240ms var(--spring-effects), border-color 240ms var(--spring-effects), box-shadow 240ms var(--spring-effects);
+    }
+    .top-nav.is-scrolled {
+      background-color: var(--hig-glass-bg);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      backdrop-filter: saturate(180%) blur(24px);
+      border-bottom-color: var(--hig-glass-rim);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .top-nav.is-scrolled, .cart-dock { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background-color: var(--hig-glass-bg-strong) !important; }
+    }
+    .top-nav-inner { max-width: 540px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; position: relative; }
+    .nav-brand-pill {
+      display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 12px 6px 8px;
+      border-radius: 999px; background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container);
+      font-size: 13px; font-weight: 700; transition: opacity 180ms var(--spring-effects), transform 220ms var(--spring-effects);
+    }
+    .nav-brand-dot {
+      width: 22px; height: 22px; border-radius: 50%; color: #FFF; display: grid; place-items: center; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--md-sys-color-primary), var(--md-sys-color-secondary));
+    }
+    .nav-inline-title {
+      position: absolute; left: 50%; transform: translateX(-50%) translateY(6px); opacity: 0;
+      font-size: 17px; font-weight: 600; letter-spacing: -0.02em; pointer-events: none; white-space: nowrap;
+      transition: opacity 200ms var(--spring-effects), transform 260ms var(--spring-spatial);
+    }
+    .top-nav.is-scrolled .nav-inline-title { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .top-nav.is-scrolled .nav-brand-pill { opacity: 0; pointer-events: none; transform: scale(0.92); }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .countdown-mini {
+      display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 999px;
+      background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container);
+      font-size: 12px; font-weight: 700;
+    }
+    .icon-btn {
+      width: var(--tap-min); height: var(--tap-min); border-radius: 999px; display: grid; place-items: center;
+      background: var(--md-sys-color-surface-container-high); border: 0.5px solid var(--md-sys-color-outline-variant);
+      transition: transform 220ms var(--spring-spatial), background-color 180ms var(--spring-effects);
+    }
+    .icon-btn:active { transform: scale(0.92); }
+    @media (hover: hover) and (pointer: fine) { .icon-btn:hover { background: var(--md-sys-color-surface-container-highest); } }
+
+    /* Hero & M3 Expressive Banner */
+    .app-shell { position: relative; z-index: 1; max-width: 540px; margin: 0 auto; padding-bottom: calc(132px + var(--safe-bottom)); }
+    .hero-section { padding: 6px var(--safe-right) 16px var(--safe-left); }
+    .large-title {
+      margin: 0; font-size: 34px; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em;
+      background: linear-gradient(125deg, var(--md-sys-color-on-surface) 15%, var(--md-sys-color-primary) 65%, var(--md-sys-color-secondary) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-sub { margin: 8px 0 0; font-size: 16px; color: var(--md-sys-color-on-surface-variant); line-height: 1.42; }
+    .nye-banner {
+      margin-top: 16px; border-radius: 28px; padding: 18px 18px 16px;
+      background: linear-gradient(135deg, var(--md-sys-color-primary-container) 0%, var(--md-sys-color-secondary-container) 62%, var(--md-sys-color-tertiary-container) 100%);
+      color: var(--md-sys-color-on-primary-container); border: 0.5px solid var(--md-sys-color-outline-variant);
+      box-shadow: 0 10px 28px rgba(194, 24, 91, 0.12);
+    }
+    .nye-banner-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .nye-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.88; }
+    .nye-headline { margin: 6px 0 2px; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+    .nye-copy { margin: 0; font-size: 14px; opacity: 0.86; line-height: 1.38; }
+    .expressive-scallop { flex-shrink: 0; width: 68px; height: 68px; position: relative; display: grid; place-items: center; color: var(--md-sys-color-primary); }
+    .expressive-scallop svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: slow-spin 24s linear infinite; }
+    .expressive-scallop span { position: relative; font-size: 12px; font-weight: 800; line-height: 1.05; text-align: center; color: var(--md-sys-color-on-primary); }
+    @keyframes slow-spin { to { transform: rotate(360deg); } }
+    .nye-meta-row {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(125, 45, 85, 0.14);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px; font-weight: 600;
+    }
+    .promo-copy-btn {
+      display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 6px 14px; border-radius: 12px;
+      background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); font-size: 13px; font-weight: 700;
+      transition: transform 220ms var(--spring-spatial);
+    }
+    .promo-copy-btn:active { transform: scale(0.94); }
+
+    /* Search & Shape-Morphing Chips */
+    .search-wrap { padding: 0 var(--safe-right) 12px var(--safe-left); }
+    .search-field {
+      display: flex; align-items: center; background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant); border-radius: 18px; min-height: 48px; padding: 0 6px 0 14px;
+      transition: border-color 180ms var(--spring-effects), box-shadow 180ms var(--spring-effects);
+    }
+    .search-field:focus-within { border-color: var(--md-sys-color-primary); box-shadow: 0 0 0 3px var(--md-sys-color-primary-container); }
+    .search-icon { color: var(--md-sys-color-on-surface-variant); flex-shrink: 0; margin-right: 10px; }
+    .search-input { width: 100%; border: none; background: transparent; outline: none; font-size: 17px; line-height: 1.3; padding: 10px 0; }
+    .search-input::placeholder { color: var(--md-sys-color-on-surface-variant); opacity: 0.78; }
+    .search-clear { width: var(--tap-min); height: var(--tap-min); display: grid; place-items: center; color: var(--md-sys-color-on-surface-variant); border-radius: 999px; flex-shrink: 0; }
+    .search-clear[hidden] { display: none; }
+
+    .chip-rail {
+      display: flex; align-items: center; gap: 8px; overflow-x: auto; scroll-snap-type: x proximity;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px var(--safe-right) 14px var(--safe-left);
+    }
+    .chip-rail::-webkit-scrollbar { display: none; }
+    .filter-chip {
+      scroll-snap-align: start; flex-shrink: 0; display: inline-flex; align-items: center; gap: 7px;
+      min-height: var(--tap-min); padding: 8px 16px; border-radius: 14px;
+      background: var(--md-sys-color-surface-container); color: var(--md-sys-color-on-surface-variant);
+      border: 1px solid var(--md-sys-color-outline-variant); font-size: 15px; font-weight: 600;
+      transition: border-radius 320ms var(--spring-spatial), transform 240ms var(--spring-spatial), background-color 200ms var(--spring-effects), color 200ms var(--spring-effects);
+    }
+    .filter-chip:active { transform: scale(0.94); }
+    .filter-chip.is-active {
+      border-radius: 999px; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);
+      border-color: transparent; box-shadow: 0 6px 16px rgba(194, 24, 91, 0.25);
+    }
+    .veg-square { width: 14px; height: 14px; border-radius: 3.5px; border: 1.8px solid currentColor; display: grid; place-items: center; flex-shrink: 0; }
+    .veg-square::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .veg-square.is-veg { color: var(--fssai-veg); }
+    .veg-square.is-nonveg { color: var(--fssai-nonveg); }
+    .filter-chip.is-active .veg-square.is-veg { color: var(--md-sys-color-on-primary); }
+
+    /* Dish Cards */
+    .section-head { padding: 4px var(--safe-right) 10px var(--safe-left); display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .section-title { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+    .section-count { font-size: 13px; font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
+    .dish-list { padding: 0 var(--safe-right) 0 var(--safe-left); display: flex; flex-direction: column; gap: 14px; }
+    .dish-card {
+      display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 12px; border-radius: 26px;
+      background: var(--md-sys-color-surface-container-low); border: 1px solid var(--md-sys-color-outline-variant);
+      box-shadow: 0 2px 12px rgba(40, 10, 28, 0.05);
+    }
+    @media (min-width: 420px) { .dish-card { grid-template-columns: 126px 1fr; padding: 14px; } }
+    .dish-card-tap { display: contents; text-align: left; }
+    .dish-media { position: relative; width: 112px; height: 112px; border-radius: 20px; overflow: hidden; background: var(--md-sys-color-surface-container-highest); flex-shrink: 0; }
+    @media (min-width: 420px) { .dish-media { width: 126px; height: 126px; } }
+    .dish-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dish-badge {
+      position: absolute; top: 8px; left: 8px; padding: 3px 8px; border-radius: 999px;
+      background: rgba(20, 11, 18, 0.8); color: #FFD9E3; font-size: 11px; font-weight: 700;
+    }
+    .dish-body { min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+    .dish-top-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .dish-diet-row { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
+    .dish-rating {
+      display: inline-flex; align-items: center; gap: 3px; padding: 2px 7px; border-radius: 999px;
+      background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); font-size: 12px; font-weight: 700;
+    }
+    .dish-title { margin: 2px 0 0; font-size: 17px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.24; }
+    .dish-desc {
+      margin: 3px 0 0; font-size: 13.5px; line-height: 1.35; color: var(--md-sys-color-on-surface-variant);
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .dish-footer { margin-top: 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .dish-price-group { display: flex; flex-direction: column; }
+    .dish-price { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; }
+    .dish-eta { font-size: 12px; color: var(--md-sys-color-on-surface-variant); }
+
+    .add-btn {
+      min-width: 84px; min-height: var(--tap-min); padding: 0 16px; border-radius: 16px;
+      background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container);
+      font-size: 15px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;
+      transition: transform 240ms var(--spring-spatial);
+    }
+    .add-btn:active { transform: scale(0.92); }
+    .stepper {
+      display: inline-flex; align-items: center; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);
+      border-radius: 16px; min-height: var(--tap-min); padding: 0 2px; box-shadow: 0 6px 16px rgba(194, 24, 91, 0.25);
+    }
+    .stepper-btn { width: 38px; height: var(--tap-min); display: grid; place-items: center; font-size: 20px; font-weight: 700; border-radius: 14px; transition: transform 180ms var(--spring-spatial); }
+    .stepper-btn:active { transform: scale(0.84); }
+    .stepper-qty { min-width: 24px; text-align: center; font-size: 15px; font-weight: 800; }
+
+    .empty-state {
+      margin: 24px var(--safe-right) 0 var(--safe-left); padding: 32px 20px; border-radius: 26px; text-align: center;
+      background: var(--md-sys-color-surface-container); border: 1px dashed var(--md-sys-color-outline);
+    }
+    .empty-state[hidden] { display: none; }
+    .empty-state h3 { margin: 0 0 6px; font-size: 19px; font-weight: 700; }
+    .empty-state p { margin: 0 0 16px; font-size: 15px; color: var(--md-sys-color-on-surface-variant); }
+    .reset-btn { min-height: var(--tap-min); padding: 0 20px; border-radius: 999px; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); font-size: 15px; font-weight: 700; }
+
+    /* Floating Inset Liquid Glass Bag Dock (iOS 26 Safe) */
+    .cart-dock-wrap { position: fixed; left: var(--safe-left); right: var(--safe-right); bottom: calc(12px + var(--safe-bottom)); z-index: 45; pointer-events: none; display: flex; justify-content: center; }
+    .cart-dock {
+      pointer-events: auto; width: 100%; max-width: 508px; min-height: 62px; padding: 8px 10px 8px 16px; border-radius: 999px;
+      background: var(--hig-glass-bg); -webkit-backdrop-filter: saturate(190%) blur(26px); backdrop-filter: saturate(190%) blur(26px);
+      border: 1px solid var(--hig-glass-rim); box-shadow: var(--hig-glass-shadow);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      transform: translateY(130%); opacity: 0; transition: transform 380ms var(--spring-spatial), opacity 220ms var(--spring-effects);
+    }
+    .cart-dock.is-visible { transform: translateY(0); opacity: 1; }
+    .cart-dock-info { display: flex; flex-direction: column; min-width: 0; }
+    .cart-dock-title { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+    .cart-dock-sub { font-size: 12.5px; color: var(--md-sys-color-on-surface-variant); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cart-dock-cta {
+      min-height: 46px; padding: 0 18px; border-radius: 999px; color: #FFF; font-size: 15px; font-weight: 700;
+      background: linear-gradient(135deg, var(--md-sys-color-primary), var(--md-sys-color-tertiary));
+      display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; box-shadow: 0 6px 18px rgba(194, 24, 91, 0.34);
+      transition: transform 220ms var(--spring-spatial);
+    }
+    .cart-dock-cta:active { transform: scale(0.95); }
+
+    /* Apple HIG Swipeable Bottom Sheets */
+    .sheet-backdrop { position: fixed; inset: 0; z-index: 80; background: var(--hig-scrim); opacity: 0; pointer-events: none; transition: opacity 260ms var(--spring-effects); }
+    .sheet-backdrop.is-open { opacity: 1; pointer-events: auto; }
+    .hig-sheet {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; margin: 0 auto; max-width: 540px;
+      max-height: calc(100dvh - max(28px, var(--safe-top)) - 8px);
+      background: var(--hig-sheet-bg); border-radius: 30px 30px 0 0; border-top: 0.5px solid var(--hig-glass-rim);
+      box-shadow: 0 -12px 48px rgba(0, 0, 0, 0.32); display: flex; flex-direction: column;
+      transform: translateY(105%); transition: transform 360ms var(--spring-sheet); will-change: transform; overflow: hidden;
+    }
+    .hig-sheet.is-open { transform: translateY(0); }
+    .hig-sheet.is-dragging { transition: none !important; }
+    .sheet-drag-zone { padding: 10px 18px; flex-shrink: 0; touch-action: none; cursor: grab; border-bottom: 0.5px solid var(--md-sys-color-outline-variant); }
+    .sheet-grabber { width: 38px; height: 5px; border-radius: 999px; background: var(--md-sys-color-outline); margin: 0 auto 10px; }
+    .sheet-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .sheet-title { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .sheet-close { width: var(--tap-min); height: var(--tap-min); border-radius: 999px; background: var(--md-sys-color-surface-container-high); display: grid; place-items: center; flex-shrink: 0; }
+    .sheet-scroll { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 16px var(--safe-right) calc(22px + var(--safe-bottom)) var(--safe-left); flex: 1 1 auto; }
+    .detail-hero-img { width: 100%; aspect-ratio: 600 / 400; border-radius: 22px; overflow: hidden; background: var(--md-sys-color-surface-container-highest); margin-bottom: 14px; }
+    .detail-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-meta-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+    .meta-pill { padding: 5px 11px; border-radius: 999px; background: var(--md-sys-color-surface-container-high); font-size: 13px; font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
+    .option-group-title { margin: 16px 0 8px; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--md-sys-color-on-surface-variant); }
+    .spice-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .spice-opt { min-height: var(--tap-min); border-radius: 14px; background: var(--md-sys-color-surface-container); border: 1px solid var(--md-sys-color-outline-variant); font-size: 14px; font-weight: 700; }
+    .spice-opt.is-selected { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); border-color: var(--md-sys-color-secondary); }
+    .addon-row { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 8px 14px; margin-bottom: 8px; border-radius: 16px; background: var(--md-sys-color-surface-container); border: 1px solid var(--md-sys-color-outline-variant); }
+    .addon-row.is-selected { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); border-color: var(--md-sys-color-primary); }
+    .sheet-footer { padding: 12px var(--safe-right) calc(14px + var(--safe-bottom)) var(--safe-left); border-top: 0.5px solid var(--md-sys-color-outline-variant); background: var(--hig-sheet-bg); flex-shrink: 0; }
+    .primary-cta {
+      width: 100%; min-height: 52px; border-radius: 18px; color: #FFF; font-size: 17px; font-weight: 700;
+      background: linear-gradient(135deg, var(--md-sys-color-primary), var(--md-sys-color-secondary));
+      display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 8px 22px rgba(194, 24, 91, 0.28);
+      transition: transform 220ms var(--spring-spatial);
+    }
+    .primary-cta:active { transform: scale(0.97); }
+    .bag-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 0.5px solid var(--md-sys-color-outline-variant); }
+    .bag-item-title { font-size: 16px; font-weight: 700; margin: 0; }
+    .bag-item-meta { font-size: 13px; color: var(--md-sys-color-on-surface-variant); margin: 2px 0 0; }
+    .promo-box { margin-top: 14px; display: flex; gap: 8px; }
+    .promo-input { flex: 1; min-height: 46px; border-radius: 14px; border: 1px solid var(--md-sys-color-outline-variant); background: var(--md-sys-color-surface-container-high); padding: 0 14px; font-size: 17px; outline: none; }
+    .promo-apply { min-height: 46px; padding: 0 16px; border-radius: 14px; background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); font-size: 15px; font-weight: 700; }
+    .bill-card { margin-top: 14px; padding: 14px 16px; border-radius: 20px; background: var(--md-sys-color-surface-container); display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+    .bill-row { display: flex; justify-content: space-between; color: var(--md-sys-color-on-surface-variant); }
+    .bill-row.is-discount { color: var(--fssai-veg); font-weight: 600; }
+    .bill-row.is-total { padding-top: 8px; border-top: 1px solid var(--md-sys-color-outline-variant); color: var(--md-sys-color-on-surface); font-size: 18px; font-weight: 800; }
+    .swiggy-deeplink {
+      margin-top: 10px; width: 100%; min-height: 46px; border-radius: 16px; background: var(--md-sys-color-surface-container-high);
+      font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 6px;
+      text-decoration: none; color: inherit; border: 1px solid var(--md-sys-color-outline-variant);
+    }
+    .toast-pill {
+      position: fixed; top: calc(64px + var(--safe-top)); left: 50%; transform: translateX(-50%) translateY(-16px) scale(0.94);
+      z-index: 120; padding: 10px 18px; border-radius: 999px; background: var(--md-sys-color-on-surface); color: var(--md-sys-color-surface);
+      font-size: 14px; font-weight: 700; opacity: 0; pointer-events: none; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      transition: opacity 200ms var(--spring-effects), transform 280ms var(--spring-spatial); white-space: nowrap;
+    }
+    .toast-pill.is-shown { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+    #confetti-canvas { position: fixed; inset: 0; z-index: 130; pointer-events: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="top-nav" id="top-nav">
+    <div class="top-nav-inner">
+      <div class="nav-brand-pill" aria-label="Swiggy New Year Curated Menu">
+        <span class="nav-brand-dot" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.1L22 12l-7.4 2.9L12 22l-2.6-7.1L2 12l7.4-2.9z"/></svg>
+        </span>
+        <span>Swiggy NYE ’27</span>
+      </div>
+      <span class="nav-inline-title">NYE Feast ’27</span>
+      <div class="nav-actions">
+        <div class="countdown-mini tabular" id="countdown-pill" aria-live="off">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="countdown-text">--:--:--</span>
+        </div>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle Light or Dark Theme">
+          <svg id="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="hero-section">
+      <h1 class="large-title" id="large-title-sentinel">NYE Feast ’27</h1>
+      <p class="hero-sub">Hand-picked Indian crowd-pleasers trending on Swiggy tonight. Tap any dish to customize spice &amp; extras.</p>
+      <article class="nye-banner" aria-label="New Year Delivery Offer">
+        <div class="nye-banner-top">
+          <div>
+            <div class="nye-kicker">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>
+              <span>Midnight Express • India</span>
+            </div>
+            <h2 class="nye-headline">Flat ₹100 Off NYE Party Bowls</h2>
+            <p class="nye-copy">Pre-midnight kitchen dispatch in ~28–38 mins before the 12:00 AM rush.</p>
+          </div>
+          <div class="expressive-scallop" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="currentColor">
+              <path d="M50 3 C57 3 60 11 66 13 C72 15 79 9 84 14 C89 19 83 26 85 32 C87 38 95 41 95 48 C95 55 87 58 85 64 C83 70 89 77 84 82 C79 87 72 81 66 83 C60 85 57 93 50 93 C43 93 40 85 34 83 C28 81 21 87 16 82 C11 77 17 70 15 64 C13 58 5 55 5 48 C5 41 13 38 15 32 C17 26 11 19 16 14 C21 9 28 15 34 13 C40 11 43 3 50 3 Z"/>
+            </svg>
+            <span>2027<br>LIVE</span>
+          </div>
+        </div>
+        <div class="nye-meta-row">
+          <span>Orders above ₹499 • Free Delivery</span>
+          <button class="promo-copy-btn" id="copy-promo-btn" type="button">Apply NYE2027</button>
+        </div>
+      </article>
+    </section>
+
+    <section aria-label="Search and Filter Menu">
+      <div class="search-wrap">
+        <div class="search-field">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input id="search-input" class="search-input" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" placeholder="Search biryani, paneer, dosa, gulab jamun…" aria-label="Search Indian dishes">
+          <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="chip-rail" id="chip-rail" role="tablist" aria-label="Dish categories">
+        <button class="filter-chip is-active" data-filter="all" type="button" role="tab" aria-selected="true">All Picks</button>
+        <button class="filter-chip" data-filter="veg" type="button" role="tab" aria-selected="false"><span class="veg-square is-veg" aria-hidden="true"></span>Pure Veg</button>
+        <button class="filter-chip" data-filter="starters" type="button" role="tab" aria-selected="false">Party Starters</button>
+        <button class="filter-chip" data-filter="mains" type="button" role="tab" aria-selected="false">Biryani &amp; Mains</button>
+        <button class="filter-chip" data-filter="desserts" type="button" role="tab" aria-selected="false">Mithai Finale</button>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2 class="section-title">Swiggy New Year Picks</h2>
+      <span class="section-count tabular" id="dish-count">10 dishes</span>
+    </div>
+    <section class="dish-list" id="dish-list" aria-live="polite"></section>
+    <div class="empty-state" id="empty-state" hidden>
+      <h3>No dishes match that craving</h3>
+      <p>Try clearing your filter or searching for biryani, momos, or gulab jamun.</p>
+      <button class="reset-btn" id="reset-filters-btn" type="button">Show All 10 Picks</button>
+    </div>
+  </main>
+
+  <div class="cart-dock-wrap">
+    <div class="cart-dock" id="cart-dock" role="region" aria-label="Order Bag Summary" aria-live="polite">
+      <div class="cart-dock-info">
+        <span class="cart-dock-title tabular" id="dock-summary">0 items • ₹0</span>
+        <span class="cart-dock-sub" id="dock-sub">Add ₹499+ for ₹100 NYE discount</span>
+      </div>
+      <button class="cart-dock-cta" id="open-bag-btn" type="button">
+        <span>Review Bag</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="sheet-backdrop" id="sheet-backdrop" aria-hidden="true"></div>
+
+  <section class="hig-sheet" id="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="detail-sheet-title" hidden>
+    <div class="sheet-drag-zone" data-sheet="detail">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <h2 class="sheet-title" id="detail-sheet-title">Dish Details</h2>
+        <button class="sheet-close" type="button" data-close-sheet="detail" aria-label="Close dish details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="sheet-scroll" id="detail-sheet-body"></div>
+    <div class="sheet-footer"><button class="primary-cta tabular" id="detail-add-cta" type="button">Add to Bag</button></div>
+  </section>
+
+  <section class="hig-sheet" id="bag-sheet" role="dialog" aria-modal="true" aria-labelledby="bag-sheet-title" hidden>
+    <div class="sheet-drag-zone" data-sheet="bag">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <h2 class="sheet-title" id="bag-sheet-title">Your NYE Bag</h2>
+        <button class="sheet-close" type="button" data-close-sheet="bag" aria-label="Close order bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="sheet-scroll" id="bag-sheet-body"></div>
+    <div class="sheet-footer">
+      <button class="primary-cta tabular" id="place-order-cta" type="button">Confirm NYE Feast</button>
+      <a class="swiggy-deeplink" id="swiggy-search-link" href="https://www.swiggy.com/search?query=Biryani" target="_blank" rel="noopener noreferrer">
+        <span>Open Dish Search on Swiggy.com</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <div class="toast-pill" id="toast-pill" role="status" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    "use strict";
+    function svgFallback(bg1, bg2, col, type) {
+      let art = "";
+      if (type === "bowl") art = `<circle cx='150' cy='110' r='64' fill='#E0A94F'/><circle cx='150' cy='110' r='52' fill='${col}'/><circle cx='150' cy='110' r='26' fill='none' stroke='#FFF6EB' stroke-width='5' stroke-dasharray='75 35'/><rect x='141' y='101' width='18' height='18' rx='4' fill='#FFE066'/>`;
+      else if (type === "plate") art = `<circle cx='150' cy='110' r='68' fill='#FFF7FA'/><circle cx='150' cy='110' r='56' fill='#F5DDE8'/><circle cx='132' cy='104' r='24' fill='${col}'/><circle cx='168' cy='116' r='22' fill='#F2B86B'/>`;
+      else art = `<circle cx='150' cy='110' r='64' fill='#FFF2F7'/><circle cx='150' cy='110' r='54' fill='#E8A74C'/><circle cx='133' cy='94' r='16' fill='${col}'/><circle cx='167' cy='94' r='16' fill='${col}'/><circle cx='133' cy='126' r='16' fill='${col}'/><circle cx='167' cy='126' r='16' fill='${col}'/>`;
+      return "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 220'><defs><radialGradient id='g' cx='50%25' cy='45%25' r='60%25'><stop offset='0%25' stop-color='${bg2}'/><stop offset='100%25' stop-color='${bg1}'/></radialGradient></defs><rect width='300' height='220' fill='url(%23g)'/>${art}</svg>`);
+    }
+
+    const DISHES = [
+      { id: "biryani", name: "Hyderabadi Chicken Dum Biryani", category: "mains", veg: false, price: 349, rating: "4.7", eta: "28–34 min", badge: "NYE #1", desc: "Saffron basmati layered over slow-cooked spiced chicken, served with mirchi ka salan & burani raita.", image: "assets/biryani.png", fallback: svgFallback("#4A1230","#8A2454","#FFF4D2","bowl") },
+      { id: "butter-chicken", name: "Old Delhi Butter Chicken & Naan", category: "mains", veg: false, price: 379, rating: "4.8", eta: "30–36 min", badge: "Party Combo", desc: "Charred tandoori chicken simmered in velvety makhani tomato-cashew gravy with 2 garlic butter naans.", image: "assets/butter-chicken.png", fallback: svgFallback("#541328","#9E284B","#D94E28","bowl") },
+      { id: "paneer-tikka", name: "Smoky Charcoal Paneer Tikka", category: "starters", veg: true, price: 289, rating: "4.6", eta: "24–30 min", badge: "Bestseller", desc: "Tandoor-charred cottage cheese cubes marinated in hung curd, ajwain & Kashmiri chilli with mint dip.", image: "assets/paneer-tikka.png", fallback: svgFallback("#3B1645","#7B328A","#F28D35","plate") },
+      { id: "momos", name: "Tandoori Kurkure Momos (8 pcs)", category: "starters", veg: true, price: 209, rating: "4.5", eta: "22–28 min", badge: "Late Night", desc: "Crispy-crusted dumplings tossed in smoky peri-peri & tandoori spice with fiery red garlic chutney.", image: "assets/momos.png", fallback: svgFallback("#4A102E","#9C1E53","#D94E28","plate") },
+      { id: "chole-bhature", name: "Pindi Chole Bhature Platter", category: "mains", veg: true, price: 219, rating: "4.7", eta: "25–32 min", badge: "Top Rated", desc: "Slow-brewed dark spiced chickpeas paired with two pillowy golden bhaturas & pickled onions.", image: "assets/chole-bhature.png", fallback: svgFallback("#4D1838","#8C2C5E","#6E3219","plate") },
+      { id: "masala-dosa", name: "Ghee Roast Masala Dosa", category: "mains", veg: true, price: 199, rating: "4.6", eta: "20–26 min", badge: "Crisp & Hot", desc: "Golden crepe glazed in aromatic cow ghee, stuffed with tempered potato masala, 3 chutneys & sambar.", image: "assets/masala-dosa.png", fallback: svgFallback("#431438","#852869","#E8AB54","plate") },
+      { id: "pav-bhaji", name: "Mumbai Butter Pav Bhaji", category: "mains", veg: true, price: 229, rating: "4.7", eta: "24–30 min", badge: "Crowd Pleaser", desc: "Tawa-mashed spiced veggie bhaji topped with melting butter, served with 2 toasted ladi pavs & lime.", image: "assets/pav-bhaji.png", fallback: svgFallback("#52152E","#A1264D","#D44324","plate") },
+      { id: "dal-makhani", name: "24-Hr Slow Dal Makhani Combo", category: "mains", veg: true, price: 299, rating: "4.8", eta: "28–35 min", badge: "Chef’s Pick", desc: "Overnight-simmered black urad lentils finished with cream & kasuri methi, paired with 2 butter naans.", image: "assets/dal-makhani.png", fallback: svgFallback("#331442","#6E2B85","#702A1B","bowl") },
+      { id: "samosa-chaat", name: "Dilli Crispy Samosa Chaat", category: "starters", veg: true, price: 169, rating: "4.5", eta: "18–24 min", badge: "Quick Bite", desc: "Crushed Punjabi samosas layered with warm ragda, sweet tamarind, mint chutney, curd & ruby pomegranate.", image: "assets/samosa-chaat.png", fallback: svgFallback("#4A143B","#8F246B","#D9822B","plate") },
+      { id: "gulab-jamun", name: "Warm Khoya Gulab Jamun (4 pcs)", category: "desserts", veg: true, price: 149, rating: "4.9", eta: "18–25 min", badge: "Sweet 2027", desc: "Melt-in-mouth khoya dumplings soaked in warm cardamom-rosewater syrup with pistachio slivers.", image: "assets/gulab-jamun.png", fallback: svgFallback("#4A0E2B","#941A55","#7A2E16","sweet") }
+    ];
+
+    const ADDONS = [
+      { id: "raita", name: "Burani Garlic Raita", price: 39 },
+      { id: "naan", name: "Extra Butter Garlic Naan", price: 59 },
+      { id: "chutney", name: "Extra Mint & Peri-Peri Dip", price: 29 }
+    ];
+
+    const state = { filter: "all", query: "", cart: {}, promoCode: "", activeDetailDishId: null, detailSpice: "Medium", detailAddons: new Set(), savedScrollY: 0, openSheet: null };
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+    const dishListEl = $("#dish-list"), emptyStateEl = $("#empty-state"), dishCountEl = $("#dish-count");
+    const cartDockEl = $("#cart-dock"), dockSummaryEl = $("#dock-summary"), dockSubEl = $("#dock-sub");
+    const backdropEl = $("#sheet-backdrop"), detailSheetEl = $("#detail-sheet"), bagSheetEl = $("#bag-sheet"), toastEl = $("#toast-pill");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg; toastEl.classList.add("is-shown");
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove("is-shown"), 2200);
+    }
+
+    const themeMeta = $("#theme-color-meta"), themeIcon = $("#theme-icon");
+    const isDark = () => document.documentElement.dataset.theme === "dark";
+    function syncThemeMeta() {
+      const dark = isDark();
+      themeMeta.setAttribute("content", state.openSheet ? (dark ? "#090408" : "#8F7B85") : (dark ? "#140B12" : "#FFF7FA"));
+      themeIcon.innerHTML = dark
+        ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>';
+    }
+    $("#theme-toggle").addEventListener("click", () => {
+      const next = isDark() ? "light" : "dark";
+      document.documentElement.dataset.theme = next; syncThemeMeta();
+      showToast(next === "dark" ? "Midnight Plum Theme" : "Rose Cream Theme");
+    });
+    matchMedia("(prefers-color-scheme:dark)").addEventListener("change", e => {
+      document.documentElement.dataset.theme = e.matches ? "dark" : "light"; syncThemeMeta();
+    });
+    syncThemeMeta();
+
+    const topNav = $("#top-nav"), sentinel = $("#large-title-sentinel");
+    if ("IntersectionObserver" in window && sentinel) {
+      new IntersectionObserver(e => topNav.classList.toggle("is-scrolled", !e[0].isIntersecting), { rootMargin: "-52px 0px 0px 0px" }).observe(sentinel);
+    }
+
+    const countdownTextEl = $("#countdown-text");
+    function updateCountdown() {
+      const now = new Date();
+      if (now.getMonth() === 11 && now.getDate() === 31) {
+        const diff = Math.max(0, Math.floor((new Date(now.getFullYear() + 1, 0, 1) - now) / 1000));
+        countdownTextEl.textContent = [Math.floor(diff/3600), Math.floor((diff%3600)/60), diff%60].map(n => String(n).padStart(2,"0")).join(":");
+      } else {
+        countdownTextEl.textContent = `HAPPY ${now.getFullYear() === 2026 ? 2027 : now.getFullYear()}!`;
+      }
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+
+    const getDishQty = id => Object.values(state.cart).reduce((s, i) => s + (i.dishId === id ? i.qty : 0), 0);
+    function adjustDish(id, delta) {
+      const keys = Object.keys(state.cart).filter(k => state.cart[k].dishId === id);
+      if (!keys.length && delta > 0) state.cart[`${id}__Medium__`] = { dishId: id, spice: "Medium", addons: [], qty: 1 };
+      else if (delta > 0) state.cart[keys[0]].qty += 1;
+      else if (keys.length) { const k = keys[keys.length - 1]; state.cart[k].qty -= 1; if (state.cart[k].qty <= 0) delete state.cart[k]; }
+      renderMenu(); updateDock();
+    }
+
+    function calcTotals() {
+      let totalItems = 0, subtotal = 0;
+      for (const it of Object.values(state.cart)) {
+        const d = DISHES.find(x => x.id === it.dishId); if (!d) continue;
+        const extra = it.addons.reduce((s, a) => s + (ADDONS.find(x => x.id === a)?.price || 0), 0);
+        subtotal += (d.price + extra) * it.qty; totalItems += it.qty;
+      }
+      const packaging = totalItems > 0 ? 29 : 0, delivery = subtotal >= 499 || !totalItems ? 0 : 35;
+      const code = state.promoCode.trim().toUpperCase();
+      let discount = 0;
+      if (code === "NYE2027" && subtotal >= 499) discount = 100;
+      else if (code === "SWIGGYNEW" && subtotal > 0) discount = Math.min(120, Math.round(subtotal * 0.15));
+      return { totalItems, subtotal, packaging, delivery, discount, grandTotal: Math.max(0, subtotal + packaging + delivery - discount), code };
+    }
+
+    function updateDock() {
+      const { totalItems, subtotal, discount, grandTotal } = calcTotals();
+      cartDockEl.classList.toggle("is-visible", totalItems > 0);
+      if (totalItems > 0) {
+        dockSummaryEl.textContent = `${totalItems} ${totalItems === 1 ? "item" : "items"} • ₹${grandTotal}`;
+        dockSubEl.textContent = discount > 0 ? `Saved ₹${discount} with promo • Free NYE delivery` : subtotal < 499 ? `Add ₹${499 - subtotal} more for ₹100 off (NYE2027)` : `Unlocked Free Delivery • Tap NYE2027 for ₹100 off`;
+      }
+    }
+
+    function renderMenu() {
+      const q = state.query.trim().toLowerCase();
+      const items = DISHES.filter(d => {
+        if (state.filter === "veg" && !d.veg) return false;
+        if (["starters","mains","desserts"].includes(state.filter) && d.category !== state.filter) return false;
+        return !q || `${d.name} ${d.desc} ${d.badge} ${d.category}`.toLowerCase().includes(q);
+      });
+      dishCountEl.textContent = `${items.length} ${items.length === 1 ? "dish" : "dishes"}`;
+      emptyStateEl.hidden = items.length > 0;
+      dishListEl.innerHTML = items.map(d => {
+        const qty = getDishQty(d.id);
+        return `
+          <article class="dish-card">
+            <button class="dish-card-tap" type="button" data-open-dish="${d.id}" aria-label="Customize ${esc(d.name)}, ₹${d.price}">
+              <div class="dish-media">
+                <img src="${d.image}" alt="${esc(d.name)}" loading="lazy" decoding="async" data-fallback="${d.fallback}">
+                <span class="dish-badge">${esc(d.badge)}</span>
+              </div>
+              <div class="dish-body">
+                <div>
+                  <div class="dish-top-meta">
+                    <span class="dish-diet-row"><span class="veg-square ${d.veg ? "is-veg" : "is-nonveg"}" aria-hidden="true"></span><span>${d.veg ? "Veg" : "Non-Veg"}</span></span>
+                    <span class="dish-rating tabular"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>${d.rating}</span>
+                  </div>
+                  <h3 class="dish-title">${esc(d.name)}</h3>
+                  <p class="dish-desc">${esc(d.desc)}</p>
+                </div>
+                <div class="dish-footer">
+                  <div class="dish-price-group"><span class="dish-price tabular">₹${d.price}</span><span class="dish-eta">${d.eta}</span></div>
+                  <div>
+                    ${qty === 0
+                      ? `<button class="add-btn" type="button" data-add-one="${d.id}">+ Add</button>`
+                      : `<div class="stepper" role="group" aria-label="Quantity"><button class="stepper-btn" type="button" data-dec="${d.id}" aria-label="Decrease">−</button><span class="stepper-qty tabular">${qty}</span><button class="stepper-btn" type="button" data-inc="${d.id}" aria-label="Increase">+</button></div>`}
+                  </div>
+                </div>
+              </div>
+            </button>
+          </article>`;
+      }).join("");
+      $$("img[data-fallback]", dishListEl).forEach(img => img.addEventListener("error", () => { img.src = img.dataset.fallback; }, { once: true }));
+    }
+
+    dishListEl.addEventListener("click", e => {
+      const a = e.target.closest("[data-add-one],[data-inc],[data-dec],[data-open-dish]");
+      if (!a) return;
+      if (a.dataset.addOne || a.dataset.inc) { e.stopPropagation(); adjustDish(a.dataset.addOne || a.dataset.inc, 1); }
+      else if (a.dataset.dec) { e.stopPropagation(); adjustDish(a.dataset.dec, -1); }
+      else if (a.dataset.openDish) openDetailSheet(a.dataset.openDish);
+    });
+
+    const searchInput = $("#search-input"), searchClear = $("#search-clear");
+    searchInput.addEventListener("input", () => { state.query = searchInput.value; searchClear.hidden = !state.query; renderMenu(); });
+    searchClear.addEventListener("click", () => { searchInput.value = ""; state.query = ""; searchClear.hidden = true; searchInput.focus(); renderMenu(); });
+    $("#chip-rail").addEventListener("click", e => {
+      const c = e.target.closest("[data-filter]"); if (!c) return;
+      state.filter = c.dataset.filter;
+      $$(".filter-chip").forEach(x => { const on = x === c; x.classList.toggle("is-active", on); x.setAttribute("aria-selected", on); });
+      renderMenu();
+    });
+    $("#reset-filters-btn").addEventListener("click", () => {
+      state.filter = "all"; state.query = ""; searchInput.value = ""; searchClear.hidden = true;
+      $$(".filter-chip").forEach(x => { const on = x.dataset.filter === "all"; x.classList.toggle("is-active", on); x.setAttribute("aria-selected", on); });
+      renderMenu();
+    });
+    $("#copy-promo-btn").addEventListener("click", () => { state.promoCode = "NYE2027"; updateDock(); showToast("Promo NYE2027 applied!"); });
+
+    function lockScroll() {
+      state.savedScrollY = window.scrollY;
+      Object.assign(document.body.style, { position: "fixed", top: `-${state.savedScrollY}px`, left: "0", right: "0", width: "100%" });
+    }
+    function unlockScroll() {
+      Object.assign(document.body.style, { position: "", top: "", left: "", right: "", width: "" });
+      window.scrollTo({ top: state.savedScrollY, behavior: "instant" });
+    }
+    function openSheet(which) {
+      const sh = which === "detail" ? detailSheetEl : bagSheetEl;
+      if (state.openSheet && state.openSheet !== which) closeSheet(state.openSheet, true);
+      if (!state.openSheet) lockScroll();
+      state.openSheet = which; sh.hidden = false; sh.style.transform = "";
+      backdropEl.classList.add("is-open"); backdropEl.setAttribute("aria-hidden", "false");
+      requestAnimationFrame(() => sh.classList.add("is-open"));
+      syncThemeMeta();
+    }
+    function closeSheet(which, immediate = false) {
+      const sh = which === "detail" ? detailSheetEl : bagSheetEl;
+      sh.classList.remove("is-open", "is-dragging"); sh.style.transform = "";
+      if (!immediate) { backdropEl.classList.remove("is-open"); backdropEl.setAttribute("aria-hidden", "true"); state.openSheet = null; unlockScroll(); syncThemeMeta(); }
+      setTimeout(() => { if (!sh.classList.contains("is-open")) sh.hidden = true; }, immediate ? 0 : 360);
+    }
+    backdropEl.addEventListener("click", () => state.openSheet && closeSheet(state.openSheet));
+    $$("[data-close-sheet]").forEach(b => b.addEventListener("click", () => closeSheet(b.dataset.closeSheet)));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && state.openSheet) closeSheet(state.openSheet); });
+
+    $$(".sheet-drag-zone").forEach(zone => {
+      const which = zone.dataset.sheet, sh = which === "detail" ? detailSheetEl : bagSheetEl;
+      let sy = 0, ly = 0, lt = 0, dy = 0, drag = false;
+      zone.addEventListener("pointerdown", e => {
+        if (e.target.closest("button")) return;
+        drag = true; sy = ly = e.clientY; lt = performance.now(); dy = 0; sh.classList.add("is-dragging"); zone.setPointerCapture(e.pointerId);
+      });
+      zone.addEventListener("pointermove", e => {
+        if (!drag) return; const raw = e.clientY - sy; dy = raw < 0 ? raw * 0.18 : raw; ly = e.clientY; lt = performance.now();
+        sh.style.transform = `translateY(${dy}px)`;
+      });
+      const end = e => {
+        if (!drag) return; drag = false; sh.classList.remove("is-dragging");
+        const v = (e.clientY - ly) / Math.max(16, performance.now() - lt);
+        if (dy > 110 || v > 0.45) closeSheet(which); else sh.style.transform = "";
+      };
+      zone.addEventListener("pointerup", end); zone.addEventListener("pointercancel", end);
+    });
+
+    function openDetailSheet(id) {
+      const d = DISHES.find(x => x.id === id); if (!d) return;
+      state.activeDetailDishId = id; state.detailSpice = "Medium"; state.detailAddons = new Set();
+      $("#detail-sheet-title").textContent = d.name;
+      const body = $("#detail-sheet-body");
+      body.innerHTML = `
+        <div class="detail-hero-img"><img src="${d.image}" alt="${esc(d.name)}" data-fallback="${d.fallback}"></div>
+        <div class="detail-meta-pills"><span class="meta-pill">${d.veg ? "Pure Veg" : "Non-Veg"}</span><span class="meta-pill tabular">★ ${d.rating}</span><span class="meta-pill">${d.eta}</span><span class="meta-pill">${esc(d.badge)}</span></div>
+        <p style="margin:0;color:var(--md-sys-color-on-surface-variant);font-size:15.5px;line-height:1.45;">${esc(d.desc)}</p>
+        <div class="option-group-title">Spice Level</div>
+        <div class="spice-row" id="spice-row">${["Mild","Medium","Fiery"].map(s => `<button type="button" class="spice-opt ${s==="Medium"?"is-selected":""}" data-spice="${s}">${s}</button>`).join("")}</div>
+        <div class="option-group-title">Swiggy NYE Add-Ons</div>
+        <div id="addons-list">${ADDONS.map(a => `<button type="button" class="addon-row" data-addon="${a.id}" style="width:100%;text-align:left;"><span style="font-size:15px;font-weight:600;">${esc(a.name)}</span><span class="tabular" style="font-size:15px;font-weight:700;">+₹${a.price}</span></button>`).join("")}</div>`;
+      const img = $("img[data-fallback]", body); img.addEventListener("error", () => { img.src = img.dataset.fallback; }, { once: true });
+      const syncCTA = () => {
+        let ex = 0; state.detailAddons.forEach(aid => { ex += ADDONS.find(x => x.id === aid)?.price || 0; });
+        $("#detail-add-cta").textContent = `Add to Bag • ₹${d.price + ex}`;
+      };
+      syncCTA();
+      $("#spice-row", body).onclick = e => { const b = e.target.closest("[data-spice]"); if (!b) return; state.detailSpice = b.dataset.spice; $$(".spice-opt", body).forEach(x => x.classList.toggle("is-selected", x === b)); };
+      $("#addons-list", body).onclick = e => { const b = e.target.closest("[data-addon]"); if (!b) return; const aid = b.dataset.addon; state.detailAddons.has(aid) ? state.detailAddons.delete(aid) : state.detailAddons.add(aid); b.classList.toggle("is-selected", state.detailAddons.has(aid)); syncCTA(); };
+      openSheet("detail");
+    }
+
+    $("#detail-add-cta").addEventListener("click", () => {
+      const d = DISHES.find(x => x.id === state.activeDetailDishId); if (!d) return;
+      const addons = Array.from(state.detailAddons).sort(), key = `${d.id}__${state.detailSpice}__${addons.join(",")}`;
+      if (!state.cart[key]) state.cart[key] = { dishId: d.id, spice: state.detailSpice, addons, qty: 0 };
+      state.cart[key].qty += 1; closeSheet("detail"); renderMenu(); updateDock(); showToast(`Added ${d.name}`);
+    });
+
+    $("#open-bag-btn").addEventListener("click", () => { renderBagSheet(); openSheet("bag"); });
+    function renderBagSheet() {
+      const body = $("#bag-sheet-body"), entries = Object.entries(state.cart), { subtotal, packaging, delivery, discount, grandTotal, code } = calcTotals();
+      if (!entries.length) { body.innerHTML = `<p style="text-align:center;color:var(--md-sys-color-on-surface-variant);padding:24px 0;">Your NYE bag is empty.</p>`; $("#place-order-cta").textContent = "Browse Menu"; return; }
+      const first = DISHES.find(d => d.id === entries[0][1].dishId);
+      if (first) $("#swiggy-search-link").href = `https://www.swiggy.com/search?query=${encodeURIComponent(first.name)}`;
+      body.innerHTML = `
+        <div>${entries.map(([key, it]) => {
+          const d = DISHES.find(x => x.id === it.dishId); if (!d) return "";
+          const adNames = it.addons.map(a => ADDONS.find(x => x.id === a)?.name).filter(Boolean);
+          const unit = d.price + it.addons.reduce((s, a) => s + (ADDONS.find(x => x.id === a)?.price || 0), 0);
+          return `<div class="bag-item"><div style="min-width:0;"><p class="bag-item-title">${esc(d.name)}</p><p class="bag-item-meta">${esc(it.spice)} spice${adNames.length ? " • " + esc(adNames.join(", ")) : ""}</p></div><div style="display:flex;align-items:center;gap:10px;flex-shrink:0;"><span class="tabular" style="font-weight:700;font-size:15px;">₹${unit * it.qty}</span><div class="stepper" style="min-height:38px;"><button class="stepper-btn" style="height:38px;width:32px;" type="button" data-bag-dec="${esc(key)}" aria-label="Remove one">−</button><span class="stepper-qty tabular">${it.qty}</span><button class="stepper-btn" style="height:38px;width:32px;" type="button" data-bag-inc="${esc(key)}" aria-label="Add one">+</button></div></div></div>`;
+        }).join("")}</div>
+        <div class="promo-box"><input id="promo-input" class="promo-input" type="text" value="${esc(state.promoCode)}" placeholder="Promo: NYE2027 or SWIGGYNEW" aria-label="Promo code"><button id="promo-apply-btn" class="promo-apply" type="button">Apply</button></div>
+        <div class="bill-card tabular">
+          <div class="bill-row"><span>Item Total</span><span>₹${subtotal}</span></div>
+          <div class="bill-row"><span>Swiggy NYE Packaging</span><span>₹${packaging}</span></div>
+          <div class="bill-row"><span>Delivery Fee</span><span>${delivery === 0 ? "FREE" : "₹" + delivery}</span></div>
+          ${discount > 0 ? `<div class="bill-row is-discount"><span>Promo (${esc(code)})</span><span>−₹${discount}</span></div>` : ""}
+          <div class="bill-row is-total"><span>To Pay</span><span>₹${grandTotal}</span></div>
+        </div>`;
+      $("#place-order-cta").textContent = `Confirm NYE Feast • ₹${grandTotal}`;
+      body.onclick = e => {
+        const inc = e.target.closest("[data-bag-inc]"), dec = e.target.closest("[data-bag-dec]");
+        if (inc) { state.cart[inc.dataset.bagInc].qty += 1; renderBagSheet(); renderMenu(); updateDock(); }
+        else if (dec) { const k = dec.dataset.bagDec; state.cart[k].qty -= 1; if (state.cart[k].qty <= 0) delete state.cart[k]; renderBagSheet(); renderMenu(); updateDock(); if (!Object.keys(state.cart).length) closeSheet("bag"); }
+        else if (e.target.id === "promo-apply-btn") {
+          const inp = $("#promo-input"); state.promoCode = inp.value.trim().toUpperCase(); inp.blur();
+          renderBagSheet(); updateDock(); const { discount: d } = calcTotals();
+          showToast(d > 0 ? `Promo ${state.promoCode} saved ₹${d}!` : "Try NYE2027 (₹499+) or SWIGGYNEW");
+        }
+      };
+    }
+
+    let activeConfettiRaf = null;
+    $("#place-order-cta").addEventListener("click", () => {
+      if (!Object.keys(state.cart).length) { closeSheet("bag"); return; }
+      closeSheet("bag"); showToast("Happy New Year 2027! Feast Locked In 🎉");
+      if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+      const c = $("#confetti-canvas"), ctx = c.getContext("2d"), dpr = devicePixelRatio || 1;
+      c.width = innerWidth * dpr; c.height = innerHeight * dpr; ctx.scale(dpr, dpr);
+      const cols = ["#FF4D8D","#C2185B","#7B3FA0","#FF8A7A","#FFD9E3","#DDB4FF"];
+      const ps = Array.from({ length: 65 }, () => ({ x: innerWidth*(0.2+Math.random()*0.6), y: innerHeight*0.72, vx: (Math.random()-0.5)*9, vy: -Math.random()*13-6, s: 5+Math.random()*5, r: Math.random()*6.28, vr: (Math.random()-0.5)*0.25, col: cols[Math.floor(Math.random()*cols.length)], l: 1 }));
+      if (activeConfettiRaf) cancelAnimationFrame(activeConfettiRaf);
+      const frame = () => {
+        ctx.clearRect(0, 0, innerWidth, innerHeight); let alive = false;
+        for (const p of ps) {
+          p.vy += 0.32; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.l -= 0.012;
+          if (p.l > 0 && p.y < innerHeight + 30) { alive = true; ctx.save(); ctx.globalAlpha = Math.max(0, p.l); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.col; ctx.fillRect(-p.s/2, -p.s/2, p.s, p.s*0.65); ctx.restore(); }
+        }
+        if (alive) activeConfettiRaf = requestAnimationFrame(frame); else ctx.clearRect(0, 0, innerWidth, innerHeight);
+      };
+      activeConfettiRaf = requestAnimationFrame(frame);
+    });
+
+    renderMenu(); updateDock();
+  })();
+  </script>
+</body>
+</html>
