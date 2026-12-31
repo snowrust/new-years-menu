@@ -872,7 +872,7 @@
         const qty = getDishQty(d.id);
         return `
           <article class="dish-card">
-            <button class="dish-card-tap" type="button" data-open-dish="${d.id}" aria-label="Customize ${esc(d.name)}, ${d.zeroTag}">
+            <div class="dish-card-tap" role="button" tabindex="0" data-open-dish="${d.id}" aria-label="Customize ${esc(d.name)}, ${d.zeroTag}">
               <div class="dish-media">
                 <img src="${d.image}" alt="${esc(d.name)}" loading="lazy" decoding="async" data-fallback="${d.fallback}">
                 <span class="dish-badge">${esc(d.badge)}</span>
@@ -898,12 +898,15 @@
                   </div>
                 </div>
               </div>
-            </button>
+            </div>
           </article>`;
       }).join("");
       $$("img[data-fallback]", dishListEl).forEach(img => img.addEventListener("error", () => { img.src = img.dataset.fallback; }, { once: true }));
     }
 
+    dishListEl.addEventListener("keydown", e => {
+      if ((e.key === "Enter" || e.key === " ") && e.target.matches(".dish-card-tap")) { e.preventDefault(); openDetailSheet(e.target.dataset.openDish); }
+    });
     dishListEl.addEventListener("click", e => {
       const a = e.target.closest("[data-add-one],[data-inc],[data-dec],[data-open-dish]");
       if (!a) return;
