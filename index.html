@@ -117,20 +117,18 @@
     .top-nav::before {
       content: "";
       position: absolute;
-      inset: 0 0 -28px 0;
+      /* Extends above the viewport top so the bar fully covers the notch / Dynamic Island area */
+      inset: calc(-1 * var(--safe-top) - 60px) 0 -28px 0;
       z-index: -1;
       pointer-events: none;
       background: linear-gradient(
         to bottom,
-        rgba(20, 11, 18, 0.86) 0%,
-        rgba(20, 11, 18, 0.56) 54%,
+        #140B12 0%,
+        #140B12 calc(var(--safe-top) + 60px),
+        rgba(20, 11, 18, 0.9) calc(var(--safe-top) + 84px),
         rgba(20, 11, 18, 0) 100%
       );
-      -webkit-backdrop-filter: saturate(185%) blur(24px);
-      backdrop-filter: saturate(185%) blur(24px);
-      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
-      mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
-      opacity: 0.92;
+      opacity: 1;
       transition: opacity 220ms var(--spring-effects);
     }
 
@@ -138,34 +136,12 @@
       opacity: 1;
     }
 
-    /* Bottom Progressive Edge Blur extending smoothly behind Safari's floating search bar */
-    .bottom-safe-blur {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: calc(56px + var(--safe-bottom));
-      z-index: 35;
-      pointer-events: none;
-      background: linear-gradient(
-        to top,
-        rgba(20, 11, 18, 0.78) 0%,
-        rgba(20, 11, 18, 0.34) 56%,
-        rgba(20, 11, 18, 0) 100%
-      );
-      -webkit-backdrop-filter: saturate(170%) blur(20px);
-      backdrop-filter: saturate(170%) blur(20px);
-      -webkit-mask-image: linear-gradient(to top, #000 0%, #000 48%, transparent 100%);
-      mask-image: linear-gradient(to top, #000 0%, #000 48%, transparent 100%);
-    }
-
     @media (prefers-reduced-transparency: reduce) {
-      .top-nav::before, .bottom-safe-blur, .cart-dock {
+      .top-nav::before, .cart-dock {
         -webkit-backdrop-filter: none !important;
         backdrop-filter: none !important;
       }
       .top-nav::before { background: var(--hig-glass-bg-strong); }
-      .bottom-safe-blur { display: none; }
       .cart-dock { background-color: var(--hig-glass-bg-strong) !important; }
     }
 
@@ -691,9 +667,6 @@
       Built strictly for one VIP person in Pune. Zero rupees charged, unlimited extra cheese approved, zero splitting bills allowed.
     </footer>
   </main>
-
-  <!-- Feathered Bottom Blur extending cleanly behind Safari's floating search bar & Home Indicator -->
-  <div class="bottom-safe-blur" aria-hidden="true"></div>
 
   <!-- Floating Inset Liquid Glass Bag Dock -->
   <div class="cart-dock-wrap">
